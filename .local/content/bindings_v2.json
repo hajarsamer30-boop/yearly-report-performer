@@ -1,0 +1,27 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Queue Items",
+      "activityId": "GetQueueItems_1",
+      "resource": "queue",
+      "key": "Shared.graduationAcmeQueue",
+      "id": "queueShared.graduationAcmeQueueSharedFalsegraduationAcmeQueueFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "Shared",
+          "isExpression": false,
+          "displayName": "Folder Path"
+        },
+        "name": {
+          "defaultValue": "graduationAcmeQueue",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

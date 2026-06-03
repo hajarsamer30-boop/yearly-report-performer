@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Open",
+  "Type": "App",
+  "Id": "dP11ycNVZ0mttRba8NZcdA",
+  "Reference": "UskEB74L5UqKiwzOP2zL2g/dP11ycNVZ0mttRba8NZcdA",
+  "Created": "2026-05-11T19:26:02.4582539Z",
+  "Updated": "2026-05-11T19:26:02.4582539Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

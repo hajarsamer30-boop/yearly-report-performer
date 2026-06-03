@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "Chrome/Chrome_downloadMonthlyReport.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "cfc03cb8-eee0-44c1-bc0b-f1a7132901e9",
+        "ActivityIdRef": "AppendItemToCollection`1_1",
+        "ActivityId": "1.137",
+        "ActivityName": "Append Items to Collection",
+        "IsTransient": false
+      }
+    ]
+  }
+}

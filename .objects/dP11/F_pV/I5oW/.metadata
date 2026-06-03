@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Open",
+  "Type": "Screen",
+  "Id": "I5oWwRFhGUeJErcwC9JJbA",
+  "Reference": "UskEB74L5UqKiwzOP2zL2g/I5oWwRFhGUeJErcwC9JJbA",
+  "ParentRef": "UskEB74L5UqKiwzOP2zL2g/F_pV-A2YME6he06Z1nTyDA",
+  "Created": "2026-05-11T19:26:02.5774641Z",
+  "Updated": "2026-05-11T19:26:02.5774641Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
